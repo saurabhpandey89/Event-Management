@@ -1,0 +1,46 @@
+/* Hero Section */
+.hero {
+  padding: 40px 0 20px;
+  transition: all 0.25s ease;
+}
+
+.hero.light {
+  background: #fff;
+  color: #111;
+}
+
+.hero.dark {
+  background: #0f0f0f;
+  color: #eee;
+}
+
+.hero-title {
+  font-size: 34px;
+  font-weight: 600;
+  text-align: left;
+  margin: 8px 0 16px;
+  color: inherit;
+}
+
+.hero p { display: none; }
+
+.hero-simple { padding: 0; }
+.hero-media { margin-top: 12px; }
+
+.hero-media img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 28px 0; }
+  .hero-title { font-size: 26px; }
+}
+
+@media (max-width: 480px) {
+  .hero { padding: 18px 0; }
+  .hero-title { font-size: 20px; }
+}

@@ -1,0 +1,188 @@
+/* Contact Info Styling */
+.contact-info-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  transition: all 0.3s ease;
+}
+
+.map-container {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.contact-info-wrapper.dark .map-container {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.map-container iframe {
+  border-radius: 10px;
+  display: block;
+}
+
+.contact-details {
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.contact-info-wrapper.light .contact-details {
+  background: white;
+  color: #333;
+}
+
+.contact-info-wrapper.dark .contact-details {
+  background: #2a2a2a;
+  color: #e0e0e0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.detail-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+}
+
+.contact-info-wrapper.dark .detail-item {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.detail-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.detail-item i {
+  font-size: 24px;
+  color: #667eea;
+  min-width: 30px;
+  margin-top: 3px;
+}
+
+.detail-item h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-info-wrapper.light .detail-item h4 {
+  color: #333;
+}
+
+.contact-info-wrapper.dark .detail-item h4 {
+  color: #fff;
+}
+
+.detail-item p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  opacity: 0.85;
+}
+
+.detail-item a {
+  color: #667eea;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.detail-item a:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.social-links {
+  margin-top: 15px;
+}
+
+.social-links h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.contact-info-wrapper.light .social-links h4 {
+  color: #333;
+}
+
+.contact-info-wrapper.dark .social-links h4 {
+  color: #fff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: #667eea;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.contact-info-wrapper.light .social-icons a {
+  background: #f0f0f0;
+}
+
+.contact-info-wrapper.dark .social-icons a {
+  background: #333;
+}
+
+.social-icons a:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .contact-details {
+    padding: 20px;
+  }
+
+  .detail-item {
+    gap: 15px;
+  }
+
+  .detail-item i {
+    font-size: 20px;
+  }
+
+  .social-icons {
+    gap: 10px;
+  }
+
+  .social-icons a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .map-container {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .detail-item {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .detail-item i {
+    margin-top: 0;
+  }
+}

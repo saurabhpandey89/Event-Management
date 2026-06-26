@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Event Management</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" role="banner">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="#" class="logo-link" aria-label="Lumina home">
+                    <img src="assets/niho-rh.svg" alt="NI HO RH logo" class="site-logo" onerror="this.onerror=null;this.src='assets/logo-small.webp'">
+                </a>
+            </div>
+
+            <nav class="nav-desktop" aria-label="Primary">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#contact" class="nav-link active">Contact</a>
+            </nav>
+
+            <div class="header-controls">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+                    <i class="far fa-moon"></i>
+                </button>
+
+                <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-label="Open sections" title="Sections">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="sectionsMenu" class="sections-menu" aria-hidden="true">
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Reach out to us</h2>
+                <p>We'd love to hear from you. Get in touch with us for any inquiries.</p>
+                <div class="hero-media">
+                    <img src="assets/lumina.jpg"
+                         srcset="assets/lumina.jpg 800w, assets/lumina.jpg 400w"
+                         sizes="(min-width:1100px) 520px, 100%"
+                         loading="lazy"
+                         alt="Lumina venue" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Left media column for wide screens -->
+                    <div class="contact-media">
+                        <img src="assets/lumina.jpg"
+                             srcset="assets/lumina.jpg 800w, assets/lumina.jpg 400w"
+                             sizes="(min-width:1100px) 520px, 100%"
+                             loading="lazy"
+                             alt="Lumina venue" />
+                    </div>
+
+                    <!-- Right column: form on top, contact info below -->
+                    <div class="contact-right">
+                        <div class="contact-form-wrapper">
+                            <h3>Send us a message</h3>
+                            <form id="contactForm" class="contact-form" novalidate>
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="subject">Subject *</label>
+                                    <input type="text" id="subject" name="subject" required>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message *</label>
+                                    <textarea id="message" name="message" rows="6" required></textarea>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <button type="submit" class="btn-submit">Send Message</button>
+                            </form>
+                            <div id="formMessage" class="form-message" style="display: none;"></div>
+                        </div>
+
+                        <div class="contact-info-wrapper">
+                            <!-- Google Map -->
+                            <div class="map-container">
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8246347181223!2d103.83429!3d1.30275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da190d73933b7d%3A0x2c0eeff169f7a2c2!2s111%20Somerset%20Rd%2C%20%2303-09%2C%20Singapore%20238164!5e0!3m2!1sen!2ssg!4v1623456789" 
+                                    width="100%" 
+                                    height="300" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+
+                            <!-- Contact Details -->
+                            <div class="contact-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <h4>Address</h4>
+                                        <p>Triple One Somerset,<br>111 Somerset Road #03-09<br>Singapore 238164</p>
+                                    </div>
+                                </div>
+
+                                <div class="detail-item">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <h4>Phone</h4>
+                                        <a href="tel:+6562727528">+65 6272 7528</a>
+                                    </div>
+                                </div>
+
+                                <div class="detail-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <div>
+                                        <h4>Email</h4>
+                                        <a href="mailto:enquiries@lumina.com.sg">enquiries@lumina.com.sg</a>
+                                    </div>
+                                </div>
+
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <h4>Business Hours</h4>
+                                        <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Links -->
+                            <div class="social-links">
+                                <h4>Follow Us</h4>
+                                <div class="social-icons">
+                                    <a href="https://www.facebook.com/luminalive/" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/luminalive/" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="https://sg.linkedin.com/company/luminalive" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 LUMINA LIVE!. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
